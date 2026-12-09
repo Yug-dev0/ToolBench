@@ -1,0 +1,8 @@
+tqdm
+numpy
+pandas
+pydantic
+tenacity
+openai>=0.28.1
+pyyaml
+requests
